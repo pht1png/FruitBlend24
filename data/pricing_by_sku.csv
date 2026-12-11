@@ -1,0 +1,6 @@
+sku,base_price_thb,packaging_cost_per_cup_thb,labor_cost_per_cup_thb,fruit_cost,commission_blend,net_price,var_cost,margin_per_cup,margin_%_of_price,margin_per_cup_recent,price_to_hold_margin_%,promo_days,uplift_%,avg_discount_%,elasticity,profit_change_+5%,profit_change_-5%,cups_change_at_hold_price_%,breakeven_uplift_10%cut_%,verdict
+Watermelon,45.0,6.0,5.0,7.78,0.27,32.7,18.78,13.92,30.94,13.75,45.4,84.0,20.31,13.27,-1.3,4.88,-5.66,-1.15,30.7,Room to raise price
+Pineapple,49.0,6.0,5.0,9.5,0.27,35.61,20.5,15.11,30.84,14.52,50.41,64.0,16.85,12.65,-1.15,5.67,-6.41,-3.2,30.83,Room to raise price
+Guava,49.0,6.0,5.5,9.37,0.27,35.57,20.87,14.7,30.01,14.03,50.58,76.0,24.48,13.08,-1.56,3.87,-4.76,-4.84,31.91,Room to raise price
+PassionFruit,65.0,6.0,6.0,20.93,0.27,47.18,32.93,14.25,21.92,6.53,80.25,76.0,17.11,13.17,-1.12,10.36,-11.63,-21.0,49.49,Room to raise price
+MixedBerryPremium,89.0,8.0,7.0,40.93,0.27,64.77,55.93,8.84,9.93,-2.46,106.99,64.0,18.76,13.78,-1.16,29.11,-32.74,-19.23,273.88,Below cost at today's fruit price: raise price or cut cost

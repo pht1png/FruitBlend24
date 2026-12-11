@@ -1,0 +1,12 @@
+﻿issue,rows,action,reason
+exact_duplicates,372,dropped,Identical rows across all columns = double export
+non_menu_items,370,dropped,"Trial orange, Combo Set A, empty cup are not among the 5 menu SKUs"
+item_name_variants,28,mapped,Raw names (TH/EN/casing/typos) mapped to 5 SKUs via explicit dict
+duplicates_after_mapping,0,checked,One row per hour x kitchen x SKU x rate code once names are unified
+fruit_cost_duplicates,0,checked,One cost per SKU per week
+fruit_cost_not_monday,0,checked,week_start is always a Monday
+fruit_cost_gap_mb_launch,1,backfilled in 03/04,Mixed Berry sold Sun 1 Mar; first cost week is Mon 2 Mar
+waste_duplicates,0,checked,One row per kitchen x SKU x day
+waste_cost_missing,4,imputed,units x (next week's fruit cost + packaging); all Mixed Berry on launch day 1 Mar
+waste_rows_missing,6,left as 0,No row = no waste recorded; too few to matter (vs 6.5k rows)
+waste_mb_launch_spike,10,kept,"Mixed Berry >30 cups/day wasted in first weeks = launch over-prep, real cost"

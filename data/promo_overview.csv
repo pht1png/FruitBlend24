@@ -1,0 +1,4 @@
+promo,name,days,units,base_units,contribution,base_contribution,discount_%,items_per_day,kitchens_per_day,months,base_margin_per_cup,promo_margin_per_cup,uplift_%,breakeven_uplift_%,incremental_profit_thb,repeat_cups_to_payback,recommendation
+RC101,Bundle Deal,32,14581,10825.3,116990.3,148897.3,15.0,1.0,4.0,"Jan, Feb, Mar, Apr, May, Jun, Jul, Sep, Oct, Nov, Dec",13.8,8.0,34.7,71.4,-31907.0,0.6,Stop: uplift under half of break-even
+RC102,Double Day New User,12,33801,19575.0,233375.9,282010.2,20.0,4.5,4.0,"Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec",14.4,6.9,72.7,108.7,-48634.3,0.2,Keep only if every extra promo cup brings back >= 0.2 full-price cups later; track new-user repeat rate
+RC103,Seasonal Push,13,19871,17944.1,181660.2,243558.7,12.0,5.0,4.0,"Jun, Jul, Aug, Sep, Oct",13.6,9.1,10.7,48.5,-61898.5,2.4,Stop: uplift under half of break-even

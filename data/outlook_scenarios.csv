@@ -1,0 +1,6 @@
+scenario,operating_profit_3m
+As-is,-709465.5635691867
+Plan,-394372.1803320056
+"Plan, but fix Mixed Berry instead of delisting",-358431.9642246756
+Plan + close Ladprao (0% of orders move),-213617.65623281372
+Plan + close Ladprao (50% of orders move),-93994.91828240966

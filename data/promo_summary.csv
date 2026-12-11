@@ -1,0 +1,7 @@
+platform,promo,name,promo_days,units,base_units,contribution,base_contribution,base_margin_per_cup,promo_margin_per_cup,uplift_%,breakeven_uplift_%,incremental_profit_thb,verdict,repeat_cups_to_payback,recommendation
+LM,RC102,Double Day New User,12,19048,11011.6,111325.7,144835.5,13.2,5.8,73.0,125.1,-33509.8,LOSES MONEY,0.3,Keep only if every extra promo cup brings back >= 0.3 full-price cups later; track new-user repeat rate
+LM,RC103,Seasonal Push,13,11261,10049.8,88729.0,122001.9,12.1,7.9,12.1,54.1,-33272.8,LOSES MONEY,2.3,Stop: uplift under half of break-even
+GB,RC103,Seasonal Push,13,8610,7894.3,92931.2,121556.8,15.4,10.8,9.1,42.7,-28625.7,LOSES MONEY,2.6,Stop: uplift under half of break-even
+LM,RC101,Bundle Deal,31,9584,7052.4,69788.5,89785.9,12.7,7.3,35.9,74.8,-19997.4,LOSES MONEY,0.6,Stop: uplift under half of break-even
+GB,RC102,Double Day New User,12,14753,8563.4,122050.2,137174.7,16.0,8.3,72.3,93.6,-15124.5,LOSES MONEY,0.2,Keep only if every extra promo cup brings back >= 0.2 full-price cups later; track new-user repeat rate
+GB,RC101,Bundle Deal,22,4997,3773.0,47201.8,59111.4,15.7,9.4,32.4,65.9,-11909.6,LOSES MONEY,0.6,Stop: uplift under half of break-even
